@@ -2,7 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Global animated gradient background and typography */
 body {
   @apply min-h-screen text-white;
   font-family: 'Inter', sans-serif;
